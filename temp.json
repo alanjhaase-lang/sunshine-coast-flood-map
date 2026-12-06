@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T03:25:37+10:00",
+ "generated_at": "2026-12-07T09:36:19+10:00",
  "stale": false,
- "forecast_issued": "2026-12-07T03:10:00+10:00",
+ "forecast_issued": "2026-12-07T08:48:04+10:00",
  "forecast_stale": false,
  "forecast": {
   "aac": "QLD_PT002",
@@ -11,14 +11,14 @@
     "date": "2026-12-07",
     "min": null,
     "max": 31,
-    "precis": "Showers. Possible late storm.",
+    "precis": "Possible shower or storm.",
     "icon": 16.0,
-    "pop": "50%"
+    "pop": "40%"
    },
    {
     "date": "2026-12-08",
     "min": 21,
-    "max": 26,
+    "max": 25,
     "precis": "Shower or two.",
     "icon": 11.0,
     "pop": "70%"
@@ -26,14 +26,14 @@
    {
     "date": "2026-12-09",
     "min": 21,
-    "max": 31,
+    "max": 30,
     "precis": "Shower or two. Possible storm.",
     "icon": 16.0,
     "pop": "50%"
    },
    {
     "date": "2026-12-10",
-    "min": 22,
+    "min": 21,
     "max": 32,
     "precis": "Shower or two.",
     "icon": 11.0,
@@ -47,21 +47,21 @@
   "id": "040861",
   "wmo": "94569",
   "name": "Sunshine Coast Airport",
-  "obs_time": "2026-12-07T03:20:00+10:00",
+  "obs_time": "2026-12-07T09:30:00+10:00",
   "lat": -26.599,
   "lon": 153.0912,
   "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml",
   "distance_km": 4.0,
-  "temp": 20.3,
+  "temp": 27.7,
   "max": {
-   "value": 29.5,
-   "time": "2026-12-06T11:52:00+10:00",
-   "start": "2026-12-06T06:00:00+10:00",
-   "end": "2026-12-06T21:00:00+10:00"
+   "value": 28.3,
+   "time": "2026-12-07T08:37:00+10:00",
+   "start": "2026-12-07T06:00:00+10:00",
+   "end": "2026-12-07T21:00:00+10:00"
   },
   "min": {
-   "value": 20.3,
-   "time": "2026-12-07T03:20:00+10:00",
+   "value": 20.2,
+   "time": "2026-12-07T04:20:00+10:00",
    "start": "2026-12-06T18:00:00+10:00",
    "end": "2026-12-07T09:00:00+10:00"
   }

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T03:25:30+10:00",
- "generated_at_text": "Mon 07 Dec 2026 03:25 AM AEST",
+ "generated_at": "2026-12-07T09:36:15+10:00",
+ "generated_at_text": "Mon 07 Dec 2026 09:36 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-07T03:18:31+10:00",
+  "feed_published": "2026-12-07T09:33:31+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -590,16 +590,6 @@
      ],
      [
       [
-       -26.69683,
-       153.1154
-      ],
-      [
-       -26.69753,
-       153.11645
-      ]
-     ],
-     [
-      [
        -26.68549,
        153.1051
       ],
@@ -610,6 +600,16 @@
       [
        -26.68698,
        153.10627
+      ]
+     ],
+     [
+      [
+       -26.69683,
+       153.1154
+      ],
+      [
+       -26.69753,
+       153.11645
       ]
      ]
     ]
