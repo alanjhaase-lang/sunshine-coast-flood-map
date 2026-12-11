@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T15:58:36+10:00",
- "generated_at_text": "Thu 10 Dec 2026 03:58 PM AEST",
+ "generated_at": "2026-12-11T21:44:52+10:00",
+ "generated_at_text": "Fri 11 Dec 2026 09:44 PM AEST",
  "stale": false,
  "source": {
   "urls": [
@@ -17,7 +17,7 @@
   "traffic": {
    "url": "https://data.qldtraffic.qld.gov.au/webcameras.geojson",
    "stale": false,
-   "count": 14
+   "count": 15
   }
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
@@ -27,14 +27,14 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 20
+   "count": 21
   }
  ],
  "counts": {
   "flood": 6,
-  "traffic": 14
+  "traffic": 15
  },
- "count": 20,
+ "count": 21,
  "cameras": [
   {
    "id": 64,
@@ -69,6 +69,24 @@
    "distance_km": 2.0,
    "lat": -26.65014,
    "lon": 153.0894,
+   "image_ok": true,
+   "image_stale": false
+  },
+  {
+   "id": 65,
+   "type": "traffic",
+   "name": "Maroochydore - Horton Parade & Plaza Parade Intersection - East",
+   "direction": "SouthEast",
+   "locality": "Maroochydore",
+   "district": "North Coast",
+   "image_url": "https://cameras.qldtraffic.qld.gov.au/Sunshine_Coast/horton-first-east.jpg",
+   "image_sourced_from": null,
+   "info": null,
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "distance_km": 2.7,
+   "lat": -26.65627,
+   "lon": 153.09219,
    "image_ok": true,
    "image_stale": false
   },
@@ -124,7 +142,9 @@
    "lat": -26.62248,
    "lon": 153.04827,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   },
   {
    "id": 54,
@@ -178,7 +198,9 @@
    "lat": -26.70746,
    "lon": 153.04675,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   },
   {
    "id": 167,
@@ -268,7 +290,9 @@
    "lat": -26.57477,
    "lon": 152.97492,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   },
   {
    "id": 269,
@@ -286,7 +310,9 @@
    "lat": -26.68479,
    "lon": 152.9595,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   },
   {
    "id": 70,
@@ -376,7 +402,9 @@
    "lat": -26.76021,
    "lon": 152.96231,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   },
   {
    "id": 257,
@@ -394,7 +422,9 @@
    "lat": -26.79894,
    "lon": 153.11487,
    "image_ok": true,
-   "image_stale": false
+   "image_time": "2026-12-11T17:45:00+10:00",
+   "image_time_text": "Fri 11 Dec 2026 05:45 PM AEST",
+   "image_stale": true
   }
  ]
 }
