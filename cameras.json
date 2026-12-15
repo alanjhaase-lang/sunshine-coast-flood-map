@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T00:30:52+10:00",
- "generated_at_text": "Tue 15 Dec 2026 12:30 AM AEST",
+ "generated_at": "2026-12-15T21:43:39+10:00",
+ "generated_at_text": "Tue 15 Dec 2026 09:43 PM AEST",
  "stale": false,
  "source": {
   "urls": [
@@ -17,7 +17,7 @@
   "traffic": {
    "url": "https://data.qldtraffic.qld.gov.au/webcameras.geojson",
    "stale": false,
-   "count": 15
+   "count": 14
   }
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
@@ -27,14 +27,14 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 21
+   "count": 20
   }
  ],
  "counts": {
   "flood": 6,
-  "traffic": 15
+  "traffic": 14
  },
- "count": 21,
+ "count": 20,
  "cameras": [
   {
    "id": 64,
@@ -53,26 +53,6 @@
    "lon": 153.0712,
    "image_ok": true,
    "image_stale": false
-  },
-  {
-   "id": 111,
-   "type": "traffic",
-   "name": "Maroochydore - Duporth Avenue & Beach Road - North",
-   "direction": "North",
-   "locality": "Maroochydore",
-   "district": "North Coast",
-   "image_url": "https://cameras.qldtraffic.qld.gov.au/Sunshine_Coast/MRNCHD-439.jpg",
-   "image_sourced_from": null,
-   "info": null,
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "distance_km": 2.0,
-   "lat": -26.65014,
-   "lon": 153.0894,
-   "image_ok": true,
-   "image_time": "2026-12-14T16:17:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 04:17 PM AEST",
-   "image_stale": true
   },
   {
    "id": 65,
@@ -144,8 +124,8 @@
    "lat": -26.62248,
    "lon": 153.04827,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   },
   {
@@ -200,8 +180,8 @@
    "lat": -26.70746,
    "lon": 153.04675,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   },
   {
@@ -292,8 +272,8 @@
    "lat": -26.57477,
    "lon": 152.97492,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   },
   {
@@ -312,8 +292,8 @@
    "lat": -26.68479,
    "lon": 152.9595,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   },
   {
@@ -404,8 +384,8 @@
    "lat": -26.76021,
    "lon": 152.96231,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   },
   {
@@ -424,8 +404,8 @@
    "lat": -26.79894,
    "lon": 153.11487,
    "image_ok": true,
-   "image_time": "2026-12-14T17:45:00+10:00",
-   "image_time_text": "Mon 14 Dec 2026 05:45 PM AEST",
+   "image_time": "2026-12-15T17:45:00+10:00",
+   "image_time_text": "Tue 15 Dec 2026 05:45 PM AEST",
    "image_stale": true
   }
  ]
