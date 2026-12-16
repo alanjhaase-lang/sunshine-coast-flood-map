@@ -1,23 +1,15 @@
 {
- "generated_at": "2026-12-17T02:16:01+10:00",
+ "generated_at": "2026-12-17T09:13:25+10:00",
  "stale": false,
- "forecast_issued": "2026-12-16T20:45:26+10:00",
+ "forecast_issued": "2026-12-17T08:47:17+10:00",
  "forecast_stale": false,
  "forecast": {
   "aac": "QLD_PT002",
   "name": "Maroochydore",
   "days": [
    {
-    "date": "2026-12-16",
-    "min": null,
-    "max": null,
-    "precis": "Partly cloudy.",
-    "icon": 3.0,
-    "pop": "10%"
-   },
-   {
     "date": "2026-12-17",
-    "min": 22,
+    "min": null,
     "max": 31,
     "precis": "Partly cloudy.",
     "icon": 3.0,
@@ -25,19 +17,27 @@
    },
    {
     "date": "2026-12-18",
-    "min": 22,
+    "min": 21,
     "max": 31,
     "precis": "Partly cloudy.",
     "icon": 3.0,
-    "pop": "10%"
+    "pop": "20%"
    },
    {
     "date": "2026-12-19",
     "min": 21,
     "max": 29,
-    "precis": "Shower or two.",
+    "precis": "Showers increasing.",
     "icon": 11.0,
-    "pop": "70%"
+    "pop": "80%"
+   },
+   {
+    "date": "2026-12-20",
+    "min": 21,
+    "max": 27,
+    "precis": "Showers.",
+    "icon": 11.0,
+    "pop": "90%"
    }
   ]
  },
@@ -47,21 +47,21 @@
   "id": "040861",
   "wmo": "94569",
   "name": "Sunshine Coast Airport",
-  "obs_time": "2026-12-17T02:10:00+10:00",
+  "obs_time": "2026-12-17T09:00:00+10:00",
   "lat": -26.599,
   "lon": 153.0912,
   "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml",
   "distance_km": 4.0,
-  "temp": 22.5,
+  "temp": 28.6,
   "max": {
-   "value": 29.8,
-   "time": "2026-12-16T12:00:00+10:00",
-   "start": "2026-12-16T06:00:00+10:00",
-   "end": "2026-12-16T21:00:00+10:00"
+   "value": 28.6,
+   "time": "2026-12-17T09:00:00+10:00",
+   "start": "2026-12-17T06:00:00+10:00",
+   "end": "2026-12-17T21:00:00+10:00"
   },
   "min": {
-   "value": 22.4,
-   "time": "2026-12-17T01:44:00+10:00",
+   "value": 21.8,
+   "time": "2026-12-17T04:38:00+10:00",
    "start": "2026-12-16T18:00:00+10:00",
    "end": "2026-12-17T09:00:00+10:00"
   }
