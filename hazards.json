@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-04T05:27:42+10:00",
- "generated_at_text": "Fri 04 Dec 2026 05:27 AM AEST",
+ "generated_at": "2026-12-17T13:19:59+10:00",
+ "generated_at_text": "Thu 17 Dec 2026 01:19 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-04T05:24:41+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-17T13:18:31+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,12 +15,53 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   }
  ],
- "count": 0,
+ "count": 1,
  "excluded": [],
- "hazards": []
+ "hazards": [
+  {
+   "id": 849485,
+   "road": "Nambour Connection Road",
+   "description": "Near Intersection of Kerlin Lane",
+   "locality": "Woombye",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Westbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-17T10:07:00+10:00",
+   "end": null,
+   "priority": "Medium",
+   "last_updated": "2026-12-17T10:38:48+10:00",
+   "last_updated_text": "Thu 17 Dec 2026 10:38 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/849485",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.66764,
+    152.97962
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.66764,
+      152.97962
+     ]
+    ],
+    "lines": []
+   }
+  }
+ ]
 }
