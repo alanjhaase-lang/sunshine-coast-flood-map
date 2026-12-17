@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T02:51:23+10:00",
- "generated_at_text": "Fri 18 Dec 2026 02:51 AM AEST",
+ "generated_at": "2026-12-18T07:04:56+10:00",
+ "generated_at_text": "Fri 18 Dec 2026 07:04 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-18T02:45:39+10:00",
+  "feed_published": "2026-12-18T07:03:52+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,53 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 1,
+   "count": 0,
    "closed": 0,
-   "partial": 1
+   "partial": 0
   }
  ],
- "count": 1,
+ "count": 0,
  "excluded": [],
- "hazards": [
-  {
-   "id": 849634,
-   "road": "Bruce Highway",
-   "description": "Caloundra Road off ramp",
-   "locality": "Meridan Plains",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Stationary vehicle",
-   "due_to": null,
-   "impact": "Lane or lanes blocked",
-   "impact_type": "Lanes blocked",
-   "severity": "partial",
-   "direction": "Northbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-18T02:39:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-18T02:45:36+10:00",
-   "last_updated_text": "Fri 18 Dec 2026 02:45 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/849634",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.77665,
-    153.04283
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.77665,
-      153.04283
-     ]
-    ],
-    "lines": []
-   }
-  }
- ]
+ "hazards": []
 }
