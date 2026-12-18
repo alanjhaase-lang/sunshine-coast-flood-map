@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-18T07:04:56+10:00",
- "generated_at_text": "Fri 18 Dec 2026 07:04 AM AEST",
+ "generated_at": "2026-12-18T15:57:24+10:00",
+ "generated_at_text": "Fri 18 Dec 2026 03:57 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-18T07:03:52+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-18T15:54:19+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,12 +15,53 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   }
  ],
- "count": 0,
+ "count": 1,
  "excluded": [],
- "hazards": []
+ "hazards": [
+  {
+   "id": 849718,
+   "road": "Kawana Way",
+   "description": "Just west of the Brightwater roundabout",
+   "locality": "Mountain Creek",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Westbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-18T10:53:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-18T14:52:59+10:00",
+   "last_updated_text": "Fri 18 Dec 2026 02:52 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/849718",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.71464,
+    153.10882
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.71464,
+      153.10882
+     ]
+    ],
+    "lines": []
+   }
+  }
+ ]
 }
