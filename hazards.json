@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T06:27:44+10:00",
- "generated_at_text": "Sun 20 Dec 2026 06:27 AM AEST",
+ "generated_at": "2026-12-20T09:25:21+10:00",
+ "generated_at_text": "Sun 20 Dec 2026 09:25 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-20T06:11:26+10:00",
+  "feed_published": "2026-12-20T09:24:25+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,12 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 3,
    "closed": 0,
-   "partial": 2
+   "partial": 3
   }
  ],
- "count": 2,
+ "count": 3,
  "excluded": [],
  "hazards": [
   {
@@ -44,8 +44,8 @@
    "start": "2026-12-18T10:53:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-20T03:16:27+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 03:16 AM AEST",
+   "last_updated": "2026-12-20T08:04:47+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 08:04 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/849718",
@@ -60,6 +60,46 @@
      [
       -26.71464,
       153.10882
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 850076,
+   "road": "Maroochydore Road",
+   "description": "Brown cow near Eudlo Flats Road",
+   "locality": "Forest Glen",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Adverse driving conditions",
+   "due_to": "Animal or wildlife",
+   "impact": "Lane or lanes reduced",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "Westbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-20T08:20:00+10:00",
+   "end": null,
+   "priority": "Medium",
+   "last_updated": "2026-12-20T08:24:44+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 08:24 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850076",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.66797,
+    153.02201
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.66797,
+      153.02201
      ]
     ],
     "lines": []
@@ -84,8 +124,8 @@
    "start": "2026-12-19T17:49:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-20T03:16:19+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 03:16 AM AEST",
+   "last_updated": "2026-12-20T08:04:58+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 08:04 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850022",
