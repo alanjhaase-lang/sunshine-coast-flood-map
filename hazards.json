@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-20T12:15:08+10:00",
- "generated_at_text": "Sun 20 Dec 2026 12:15 PM AEST",
+ "generated_at": "2026-12-20T18:26:10+10:00",
+ "generated_at_text": "Sun 20 Dec 2026 06:26 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-20T12:12:47+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-20T18:14:58+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,19 +17,19 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 1,
    "closed": 0,
-   "partial": 2
+   "partial": 1
   }
  ],
- "count": 2,
+ "count": 1,
  "excluded": [],
  "hazards": [
   {
-   "id": 849718,
-   "road": "Kawana Way",
-   "description": "Just west of the Brightwater roundabout",
-   "locality": "Mountain Creek",
+   "id": 850145,
+   "road": "Bruce Highway",
+   "description": "Prior to Bli Bli Road Exit",
+   "locality": "Rosemount",
    "lga": "Sunshine Coast Regional",
    "event_type": "Hazard",
    "event_subtype": "Stationary vehicle",
@@ -35,69 +37,29 @@
    "impact": "No blockage",
    "impact_type": "No blockage",
    "severity": "partial",
-   "direction": "Westbound",
+   "direction": "Northbound",
    "advice": "Proceed with caution",
    "information": null,
    "status": "Published",
-   "start": "2026-12-18T10:53:00+10:00",
+   "start": "2026-12-20T15:23:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-20T12:04:46+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 12:04 PM AEST",
+   "last_updated": "2026-12-20T15:24:41+10:00",
+   "last_updated_text": "Sun 20 Dec 2026 03:24 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/849718",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850145",
    "region": "twinwaters",
    "region_name": "Twin Waters",
    "marker": [
-    -26.71464,
-    153.10882
+    -26.6284,
+    152.98795
    ],
    "geometry": {
     "points": [
      [
-      -26.71464,
-      153.10882
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850022,
-   "road": "Sunshine Motorway",
-   "description": "Prior to Bruce Highway on ramp",
-   "locality": "Sippy Downs",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Stationary vehicle",
-   "due_to": null,
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "Southbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-19T17:49:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-20T12:04:57+10:00",
-   "last_updated_text": "Sun 20 Dec 2026 12:04 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850022",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.71777,
-    153.04752
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.71777,
-      153.04752
+      -26.6284,
+      152.98795
      ]
     ],
     "lines": []

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T12:15:16+10:00",
+ "generated_at": "2026-12-20T18:26:15+10:00",
  "stale": false,
- "forecast_issued": "2026-12-20T09:32:33+10:00",
+ "forecast_issued": "2026-12-20T16:56:04+10:00",
  "forecast_stale": false,
  "forecast": {
   "aac": "QLD_PT002",
@@ -10,10 +10,10 @@
    {
     "date": "2026-12-20",
     "min": null,
-    "max": 25,
+    "max": null,
     "precis": "Showers.",
     "icon": 11.0,
-    "pop": "90%"
+    "pop": "80%"
    },
    {
     "date": "2026-12-21",
