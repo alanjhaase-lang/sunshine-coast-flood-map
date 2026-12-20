@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T05:13:59+10:00",
+ "generated_at": "2026-12-21T08:33:57+10:00",
  "stale": false,
- "issued": "2026-12-21T05:01:01+10:00",
+ "issued": "2026-12-21T08:21:01+10:00",
  "source_url": "https://www.bom.gov.au/fwo/IDQ60920.xml",
  "page_url": "https://www.bom.gov.au/qld/observations/seqld.shtml",
  "attribution": "Rainfall observations © Commonwealth of Australia 2026, Bureau of Meteorology",
@@ -22,12 +22,12 @@
    "lat": -26.599,
    "lon": 153.0912,
    "distance_km": 4.0,
-   "obs_time": "2026-12-20T03:00:00+10:00",
+   "obs_time": "2026-12-21T07:30:00+10:00",
    "today_mm": null,
    "today_start": "2026-12-20T09:00:00+10:00",
-   "today_end": "2026-12-20T03:00:00+10:00",
-   "last_day_mm": 0.0,
-   "last_day_end": "2026-12-19T09:00:00+10:00",
+   "today_end": "2026-12-21T07:30:00+10:00",
+   "last_day_mm": null,
+   "last_day_end": null,
    "week_mm": null,
    "week_start": "2026-12-14T09:00:00+10:00",
    "week_days_missing": [
@@ -102,7 +102,7 @@
     {
      "date": "2026-12-19",
      "mm": 0.0,
-     "src": "obs"
+     "src": "dwo"
     }
    ],
    "obs_url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml",
@@ -116,13 +116,13 @@
    "lat": -26.6442,
    "lon": 152.9383,
    "distance_km": 14.3,
-   "obs_time": "2026-12-21T05:00:00+10:00",
-   "today_mm": 38.2,
+   "obs_time": "2026-12-21T08:20:00+10:00",
+   "today_mm": 61.2,
    "today_start": "2026-12-20T09:00:00+10:00",
-   "today_end": "2026-12-21T05:04:00+10:00",
+   "today_end": "2026-12-21T08:22:00+10:00",
    "last_day_mm": 22.8,
    "last_day_end": "2026-12-20T09:00:00+10:00",
-   "week_mm": 61.4,
+   "week_mm": 84.4,
    "week_start": "2026-12-14T09:00:00+10:00",
    "week_days_missing": [],
    "daily": [
