@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T11:35:37+10:00",
+ "generated_at": "2026-12-21T17:56:30+10:00",
  "stale": false,
- "issued": "2026-12-21T11:31:01+10:00",
+ "issued": "2026-12-21T17:51:01+10:00",
  "source_url": "https://www.bom.gov.au/fwo/IDQ60920.xml",
  "page_url": "https://www.bom.gov.au/qld/observations/seqld.shtml",
  "attribution": "Wind observations © Commonwealth of Australia 2026, Bureau of Meteorology",
@@ -12,8 +12,26 @@
   "lon": 153.0814
  },
  "radius_km": 20.0,
- "count": 1,
+ "count": 2,
  "stations": [
+  {
+   "id": "040861",
+   "wmo": "94569",
+   "name": "Sunshine Coast Airport",
+   "stn_name": "SUNSHINE COAST AIRPORT",
+   "lat": -26.599,
+   "lon": 153.0912,
+   "distance_km": 4.0,
+   "time": "2026-12-21T17:50:00+10:00",
+   "wind_dir": "SSE",
+   "wind_dir_deg": 155.0,
+   "wind_spd_kmh": 22.0,
+   "wind_spd_kt": 12.0,
+   "gust_kmh": 30.0,
+   "max_gust_kmh": 43.0,
+   "max_gust_dir": "ESE",
+   "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml"
+  },
   {
    "id": "040988",
    "wmo": "95572",
@@ -22,14 +40,14 @@
    "lat": -26.6442,
    "lon": 152.9383,
    "distance_km": 14.3,
-   "time": "2026-12-21T11:30:00+10:00",
-   "wind_dir": "ESE",
-   "wind_dir_deg": 102.0,
-   "wind_spd_kmh": 7.0,
-   "wind_spd_kt": 4.0,
-   "gust_kmh": 13.0,
-   "max_gust_kmh": 19.0,
-   "max_gust_dir": "SE",
+   "time": "2026-12-21T17:50:00+10:00",
+   "wind_dir": "SW",
+   "wind_dir_deg": 219.0,
+   "wind_spd_kmh": 4.0,
+   "wind_spd_kt": 2.0,
+   "gust_kmh": 7.0,
+   "max_gust_kmh": 28.0,
+   "max_gust_dir": "ESE",
    "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.95572.shtml"
   }
  ]
