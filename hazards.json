@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T16:58:44+10:00",
- "generated_at_text": "Tue 22 Dec 2026 04:58 PM AEST",
+ "generated_at": "2026-12-23T00:55:00+10:00",
+ "generated_at_text": "Wed 23 Dec 2026 12:55 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-22T16:52:49+10:00",
+  "feed_published": "2026-12-23T00:42:10+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,93 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 0,
    "closed": 0,
-   "partial": 2
+   "partial": 0
   }
  ],
- "count": 2,
+ "count": 0,
  "excluded": [],
- "hazards": [
-  {
-   "id": 850595,
-   "road": "Mooloolaba Road (Sippy Downs Drive)",
-   "description": "at the intersection with Frizzo Connection Road",
-   "locality": "Tanawha",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Signal fault",
-   "due_to": "Lights flashing yellow",
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T15:13:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-22T15:15:03+10:00",
-   "last_updated_text": "Tue 22 Dec 2026 03:15 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850595",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.71433,
-    153.04907
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.71433,
-      153.04907
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850536,
-   "road": "Yandina North Connection Road",
-   "description": "At the intersection of North Crossing",
-   "locality": "Yandina",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Signal fault",
-   "due_to": "Lights flashing yellow",
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T12:42:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-22T16:52:11+10:00",
-   "last_updated_text": "Tue 22 Dec 2026 04:52 PM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850536",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.55763,
-    152.95641
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.55763,
-      152.95641
-     ]
-    ],
-    "lines": []
-   }
-  }
- ]
+ "hazards": []
 }
