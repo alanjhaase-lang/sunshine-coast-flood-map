@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-22T03:49:17+10:00",
- "generated_at_text": "Tue 22 Dec 2026 03:49 AM AEST",
+ "generated_at": "2026-12-22T10:21:22+10:00",
+ "generated_at_text": "Tue 22 Dec 2026 10:21 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-22T03:48:33+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-22T10:19:21+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,12 +15,53 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 0,
+   "count": 1,
    "closed": 0,
-   "partial": 0
+   "partial": 1
   }
  ],
- "count": 0,
+ "count": 1,
  "excluded": [],
- "hazards": []
+ "hazards": [
+  {
+   "id": 850472,
+   "road": "Bli Bli Road",
+   "description": "Intersection Coronation Ave & National Park Road",
+   "locality": "Nambour",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Signal fault",
+   "due_to": "Lights flashing yellow",
+   "impact": "All lanes affected",
+   "impact_type": "Lanes affected",
+   "severity": "partial",
+   "direction": "All directions",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-22T09:12:00+10:00",
+   "end": null,
+   "priority": "High",
+   "last_updated": "2026-12-22T09:13:23+10:00",
+   "last_updated_text": "Tue 22 Dec 2026 09:13 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850472",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.61655,
+    152.96878
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.61655,
+      152.96878
+     ]
+    ],
+    "lines": []
+   }
+  }
+ ]
 }

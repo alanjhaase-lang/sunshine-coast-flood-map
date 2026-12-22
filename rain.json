@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T03:49:22+10:00",
+ "generated_at": "2026-12-22T10:21:26+10:00",
  "stale": false,
- "issued": "2026-12-22T03:41:02+10:00",
+ "issued": "2026-12-22T10:11:02+10:00",
  "source_url": "https://www.bom.gov.au/fwo/IDQ60920.xml",
  "page_url": "https://www.bom.gov.au/qld/observations/seqld.shtml",
  "attribution": "Rainfall observations © Commonwealth of Australia 2026, Bureau of Meteorology",
@@ -22,15 +22,16 @@
    "lat": -26.599,
    "lon": 153.0912,
    "distance_km": 4.0,
-   "obs_time": "2026-12-22T03:40:00+10:00",
-   "today_mm": 4.2,
-   "today_start": "2026-12-21T09:00:00+10:00",
-   "today_end": "2026-12-22T03:42:00+10:00",
+   "obs_time": "2026-12-22T10:10:00+10:00",
+   "today_mm": 3.4,
+   "today_start": "2026-12-22T09:00:00+10:00",
+   "today_end": "2026-12-22T10:13:00+10:00",
    "last_day_mm": null,
    "last_day_end": null,
-   "week_mm": 4.2,
-   "week_start": "2026-12-15T09:00:00+10:00",
+   "week_mm": 3.4,
+   "week_start": "2026-12-16T09:00:00+10:00",
    "week_days_missing": [
+    "2026-12-22",
     "2026-12-21",
     "2026-12-20"
    ],
@@ -117,21 +118,16 @@
    "lat": -26.6442,
    "lon": 152.9383,
    "distance_km": 14.3,
-   "obs_time": "2026-12-22T03:40:00+10:00",
-   "today_mm": 29.8,
-   "today_start": "2026-12-21T09:00:00+10:00",
-   "today_end": "2026-12-22T03:42:00+10:00",
-   "last_day_mm": 65.2,
-   "last_day_end": "2026-12-21T09:00:00+10:00",
-   "week_mm": 118.2,
-   "week_start": "2026-12-15T09:00:00+10:00",
+   "obs_time": "2026-12-22T10:10:00+10:00",
+   "today_mm": 5.2,
+   "today_start": "2026-12-22T09:00:00+10:00",
+   "today_end": "2026-12-22T10:13:00+10:00",
+   "last_day_mm": 39.8,
+   "last_day_end": "2026-12-22T09:00:00+10:00",
+   "week_mm": 133.4,
+   "week_start": "2026-12-16T09:00:00+10:00",
    "week_days_missing": [],
    "daily": [
-    {
-     "date": "2026-12-08",
-     "mm": 2.6,
-     "src": "dwo"
-    },
     {
      "date": "2026-12-09",
      "mm": 0.4,
@@ -195,6 +191,11 @@
     {
      "date": "2026-12-21",
      "mm": 65.2,
+     "src": "dwo"
+    },
+    {
+     "date": "2026-12-22",
+     "mm": 39.8,
      "src": "obs"
     }
    ],
