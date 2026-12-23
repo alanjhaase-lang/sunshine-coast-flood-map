@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-23T06:45:56+10:00",
- "generated_at_text": "Wed 23 Dec 2026 06:45 AM AEST",
+ "generated_at": "2026-12-23T11:12:35+10:00",
+ "generated_at_text": "Wed 23 Dec 2026 11:12 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-23T06:43:34+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-23T11:10:14+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,54 +15,14 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
-   "closed": 1,
+   "count": 1,
+   "closed": 0,
    "partial": 1
   }
  ],
- "count": 2,
+ "count": 1,
  "excluded": [],
  "closures": [
-  {
-   "id": 850576,
-   "road": "Neill Road (Mooloolah River Bridge)",
-   "description": "Flash Flooding at Mooloolah River Bridge",
-   "locality": "Mooloolah Valley",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Heavy rain",
-   "impact": "Road closed to all traffic",
-   "impact_type": "Closures",
-   "severity": "closed",
-   "direction": "Both directions",
-   "advice": "Do not drive in flood waters",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T14:35:00+10:00",
-   "end": null,
-   "priority": "High",
-   "last_updated": "2026-12-23T06:24:22+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 06:24 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://www.google.com/maps/place/26%C2%B045'36.7%22S+152%C2%B057'44.5%22E/@-26.7601915,152.960758,17z/data=!3m1!4b1!4m6!3m5!1s0x0:0x0!7e2!8m2!3d-26.7601951!4d152.962351",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850576",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.76019,
-    152.96236
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.76019,
-      152.96236
-     ]
-    ],
-    "lines": []
-   }
-  },
   {
    "id": 850575,
    "road": "Emu Mountain Arterial Road",
@@ -84,8 +42,8 @@
    "start": "2026-12-22T14:32:00+10:00",
    "end": null,
    "priority": "Medium",
-   "last_updated": "2026-12-23T06:38:15+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 06:38 AM AEST",
+   "last_updated": "2026-12-23T10:38:14+10:00",
+   "last_updated_text": "Wed 23 Dec 2026 10:38 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850575",
