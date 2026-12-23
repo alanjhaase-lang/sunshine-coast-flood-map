@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-23T11:12:35+10:00",
- "generated_at_text": "Wed 23 Dec 2026 11:12 AM AEST",
+ "generated_at": "2026-12-23T17:22:32+10:00",
+ "generated_at_text": "Wed 23 Dec 2026 05:22 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-23T11:10:14+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-23T17:21:27+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,59 +17,19 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 1,
    "closed": 0,
-   "partial": 2
+   "partial": 1
   }
  ],
- "count": 2,
+ "count": 1,
  "excluded": [],
  "hazards": [
   {
-   "id": 850766,
-   "road": "Alexandra Parade",
-   "description": "Intersection with Okinja Road",
-   "locality": "Alexandra Headland",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Signal fault",
-   "due_to": "Lights flashing yellow",
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-23T10:30:00+10:00",
-   "end": null,
-   "priority": "Medium",
-   "last_updated": "2026-12-23T10:31:21+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 10:31 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850766",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.66466,
-    153.10569
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.66466,
-      153.10569
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 850740,
+   "id": 850845,
    "road": "Bruce Highway",
-   "description": "Just after Pignata Road Underpass",
-   "locality": "Palmview",
+   "description": "1km north of Sunshine Motorway exit 194",
+   "locality": "Tanawha",
    "lga": "Sunshine Coast Regional",
    "event_type": "Hazard",
    "event_subtype": "Stationary vehicle",
@@ -75,29 +37,29 @@
    "impact": "No blockage",
    "impact_type": "No blockage",
    "severity": "partial",
-   "direction": "Northbound",
+   "direction": "Southbound",
    "advice": "Proceed with caution",
    "information": null,
    "status": "Published",
-   "start": "2026-12-23T08:59:00+10:00",
+   "start": "2026-12-23T15:05:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-23T09:00:06+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 09:00 AM AEST",
+   "last_updated": "2026-12-23T15:06:49+10:00",
+   "last_updated_text": "Wed 23 Dec 2026 03:06 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850740",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850845",
    "region": "twinwaters",
    "region_name": "Twin Waters",
    "marker": [
-    -26.75059,
-    153.04754
+    -26.71648,
+    153.03253
    ],
    "geometry": {
     "points": [
      [
-      -26.75059,
-      153.04754
+      -26.71648,
+      153.03253
      ]
     ],
     "lines": []

@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-23T11:12:35+10:00",
- "generated_at_text": "Wed 23 Dec 2026 11:12 AM AEST",
+ "generated_at": "2026-12-23T17:22:32+10:00",
+ "generated_at_text": "Wed 23 Dec 2026 05:22 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-23T11:10:14+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-23T17:21:27+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,53 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 1,
+   "count": 0,
    "closed": 0,
-   "partial": 1
+   "partial": 0
   }
  ],
- "count": 1,
+ "count": 0,
  "excluded": [],
- "closures": [
-  {
-   "id": 850575,
-   "road": "Emu Mountain Arterial Road",
-   "description": "In the vicinity of Doonan Bridge Road Exit",
-   "locality": "Doonan",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Flooding",
-   "event_subtype": "Flash flooding",
-   "due_to": "Water over road",
-   "impact": "Lane or lanes reduced",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "Southbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-22T14:32:00+10:00",
-   "end": null,
-   "priority": "Medium",
-   "last_updated": "2026-12-23T10:38:14+10:00",
-   "last_updated_text": "Wed 23 Dec 2026 10:38 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850575",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.47903,
-    153.06107
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.47903,
-      153.06107
-     ]
-    ],
-    "lines": []
-   }
-  }
- ]
+ "closures": []
 }
