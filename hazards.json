@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T16:45:48+10:00",
- "generated_at_text": "Sat 26 Dec 2026 04:45 PM AEST",
+ "generated_at": "2026-12-27T00:03:17+10:00",
+ "generated_at_text": "Sun 27 Dec 2026 12:03 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-26T16:39:35+10:00",
+  "feed_published": "2026-12-27T00:00:38+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,12 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 1,
+   "count": 2,
    "closed": 0,
-   "partial": 1
+   "partial": 2
   }
  ],
- "count": 1,
+ "count": 2,
  "excluded": [],
  "hazards": [
   {
@@ -44,8 +44,8 @@
    "start": "2026-12-24T07:03:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-26T16:03:13+10:00",
-   "last_updated_text": "Sat 26 Dec 2026 04:03 PM AEST",
+   "last_updated": "2026-12-26T20:05:25+10:00",
+   "last_updated_text": "Sat 26 Dec 2026 08:05 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850984",
@@ -60,6 +60,46 @@
      [
       -26.51468,
       152.95448
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 851479,
+   "road": "Bruce Highway",
+   "description": "Vehicle in the left shoulder between Caloundra Road and Sunshine Motorway",
+   "locality": "Palmview",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Northbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-26T18:42:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-26T20:05:32+10:00",
+   "last_updated_text": "Sat 26 Dec 2026 08:05 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851479",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.75338,
+    153.04706
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.75338,
+      153.04706
      ]
     ],
     "lines": []
