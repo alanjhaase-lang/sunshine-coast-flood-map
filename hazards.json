@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T16:01:26+10:00",
- "generated_at_text": "Mon 28 Dec 2026 04:01 PM AEST",
+ "generated_at": "2026-12-29T02:49:37+10:00",
+ "generated_at_text": "Tue 29 Dec 2026 02:49 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-28T16:00:33+10:00",
+  "feed_published": "2026-12-29T02:49:24+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -44,8 +44,8 @@
    "start": "2026-12-24T07:03:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-28T13:47:24+10:00",
-   "last_updated_text": "Mon 28 Dec 2026 01:47 PM AEST",
+   "last_updated": "2026-12-28T22:55:59+10:00",
+   "last_updated_text": "Mon 28 Dec 2026 10:55 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850984",
