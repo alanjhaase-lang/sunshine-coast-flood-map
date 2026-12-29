@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-29T10:55:29+10:00",
- "generated_at_text": "Tue 29 Dec 2026 10:55 AM AEST",
+ "generated_at": "2026-12-29T18:03:34+10:00",
+ "generated_at_text": "Tue 29 Dec 2026 06:03 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-29T10:54:26+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-29T18:03:11+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -23,46 +25,6 @@
  "count": 2,
  "excluded": [],
  "hazards": [
-  {
-   "id": 850984,
-   "road": "Bruce Highway",
-   "description": "Just after Eumundi Noosa Road",
-   "locality": "North Arm",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Stationary vehicle",
-   "due_to": null,
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "Southbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-24T07:03:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-29T10:07:01+10:00",
-   "last_updated_text": "Tue 29 Dec 2026 10:07 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850984",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.51468,
-    152.95448
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.51468,
-      152.95448
-     ]
-    ],
-    "lines": []
-   }
-  },
   {
    "id": 851853,
    "road": "Bruce Highway",
@@ -82,8 +44,8 @@
    "start": "2026-12-29T10:34:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-29T10:36:26+10:00",
-   "last_updated_text": "Tue 29 Dec 2026 10:36 AM AEST",
+   "last_updated": "2026-12-29T16:20:08+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 04:20 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
@@ -98,6 +60,46 @@
      [
       -26.7244,
       153.04354
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 851934,
+   "road": "Bruce Highway",
+   "description": "Prior to Kiel Mountain Road Overpass",
+   "locality": "Woombye",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Southbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-29T17:29:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-29T17:30:25+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 05:30 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851934",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.65568,
+    152.99275
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.65568,
+      152.99275
      ]
     ],
     "lines": []
