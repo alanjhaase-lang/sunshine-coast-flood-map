@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-29T02:49:37+10:00",
- "generated_at_text": "Tue 29 Dec 2026 02:49 AM AEST",
+ "generated_at": "2026-12-29T10:55:29+10:00",
+ "generated_at_text": "Tue 29 Dec 2026 10:55 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-29T02:49:24+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-29T10:54:26+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,12 +15,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 1,
+   "count": 2,
    "closed": 0,
-   "partial": 1
+   "partial": 2
   }
  ],
- "count": 1,
+ "count": 2,
  "excluded": [],
  "hazards": [
   {
@@ -44,8 +42,8 @@
    "start": "2026-12-24T07:03:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-28T22:55:59+10:00",
-   "last_updated_text": "Mon 28 Dec 2026 10:55 PM AEST",
+   "last_updated": "2026-12-29T10:07:01+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 10:07 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/850984",
@@ -60,6 +58,46 @@
      [
       -26.51468,
       152.95448
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 851853,
+   "road": "Bruce Highway",
+   "description": "on exit ramp to Frizzo Connection Road left shoulder",
+   "locality": "Tanawha",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Northbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-29T10:34:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-29T10:36:26+10:00",
+   "last_updated_text": "Tue 29 Dec 2026 10:36 AM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.7244,
+    153.04354
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.7244,
+      153.04354
      ]
     ],
     "lines": []
