@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T04:07:05+10:00",
+ "generated_at": "2026-12-31T09:40:31+10:00",
  "stale": false,
- "forecast_issued": "2026-12-31T03:10:00+10:00",
+ "forecast_issued": "2026-12-31T08:45:49+10:00",
  "forecast_stale": false,
  "forecast": {
   "aac": "QLD_PT002",
@@ -21,7 +21,7 @@
     "max": 33,
     "precis": "Possible early storm. Showers.",
     "icon": 16.0,
-    "pop": "70%"
+    "pop": "80%"
    },
    {
     "date": "2027-01-02",
@@ -34,10 +34,10 @@
    {
     "date": "2027-01-03",
     "min": 21,
-    "max": 29,
-    "precis": "Possible shower.",
-    "icon": 17.0,
-    "pop": "40%"
+    "max": 28,
+    "precis": "Partly cloudy.",
+    "icon": 3.0,
+    "pop": "30%"
    }
   ]
  },
@@ -47,17 +47,17 @@
   "id": "040861",
   "wmo": "94569",
   "name": "Sunshine Coast Airport",
-  "obs_time": "2026-12-31T04:00:00+10:00",
+  "obs_time": "2026-12-31T09:30:00+10:00",
   "lat": -26.599,
   "lon": 153.0912,
   "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml",
   "distance_km": 4.0,
-  "temp": 21.9,
+  "temp": 27.7,
   "max": {
-   "value": 33.4,
-   "time": "2026-12-30T11:17:00+10:00",
-   "start": "2026-12-30T06:00:00+10:00",
-   "end": "2026-12-30T21:00:00+10:00"
+   "value": 28.0,
+   "time": "2026-12-31T09:06:00+10:00",
+   "start": "2026-12-31T06:00:00+10:00",
+   "end": "2026-12-31T21:00:00+10:00"
   },
   "min": {
    "value": 21.8,
