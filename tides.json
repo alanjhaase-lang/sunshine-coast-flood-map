@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T20:32:09+10:00",
- "generated_at_text": "Wed 30 Dec 2026 08:32 PM AEST",
+ "generated_at": "2026-12-31T04:07:03+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 04:07 AM AEST",
  "stale": false,
  "location": "Mooloolaba",
  "aac": "QLD_TP019",
@@ -16,14 +16,14 @@
  "note": "Astronomical predictions only (no weather, storm-surge or flood effects). Times AEST. Heights in metres on the BOM tide-table datum, which may differ from the live gauge datum.",
  "predictions": [
   {
-   "time": "2026-12-31T02:07+10:00",
-   "type": "high",
-   "height_m": 1.39
-  },
-  {
    "time": "2026-12-31T07:53+10:00",
    "type": "low",
    "height_m": 0.72
+  },
+  {
+   "time": "2026-12-31T13:50+10:00",
+   "type": "high",
+   "height_m": 1.48
   }
  ]
 }
