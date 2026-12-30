@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-30T12:57:19+10:00",
- "generated_at_text": "Wed 30 Dec 2026 12:57 PM AEST",
+ "generated_at": "2026-12-30T20:32:06+10:00",
+ "generated_at_text": "Wed 30 Dec 2026 08:32 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-30T12:52:19+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-30T20:30:29+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -15,12 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 4,
    "closed": 0,
-   "partial": 2
+   "partial": 4
   }
  ],
- "count": 2,
+ "count": 4,
  "excluded": [],
  "hazards": [
   {
@@ -42,8 +44,8 @@
    "start": "2026-12-29T10:34:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-30T10:32:45+10:00",
-   "last_updated_text": "Wed 30 Dec 2026 10:32 AM AEST",
+   "last_updated": "2026-12-30T20:05:04+10:00",
+   "last_updated_text": "Wed 30 Dec 2026 08:05 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
@@ -82,8 +84,8 @@
    "start": "2026-12-29T17:29:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-30T10:32:47+10:00",
-   "last_updated_text": "Wed 30 Dec 2026 10:32 AM AEST",
+   "last_updated": "2026-12-30T20:05:05+10:00",
+   "last_updated_text": "Wed 30 Dec 2026 08:05 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851934",
@@ -98,6 +100,86 @@
      [
       -26.65568,
       152.99275
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 852123,
+   "road": "Bruce Highway",
+   "description": "3km south of Caloundra Road left shoulder",
+   "locality": "Corbould Park",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Southbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-30T19:15:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-30T20:06:46+10:00",
+   "last_updated_text": "Wed 30 Dec 2026 08:06 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852123",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.80196,
+    153.04197
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.80196,
+      153.04197
+     ]
+    ],
+    "lines": []
+   }
+  },
+  {
+   "id": 852130,
+   "road": "Bruce Highway",
+   "description": "South of Caloundra Road",
+   "locality": "Meridan Plains",
+   "lga": "Sunshine Coast Regional",
+   "event_type": "Hazard",
+   "event_subtype": "Stationary vehicle",
+   "due_to": null,
+   "impact": "No blockage",
+   "impact_type": "No blockage",
+   "severity": "partial",
+   "direction": "Southbound",
+   "advice": "Proceed with caution",
+   "information": null,
+   "status": "Published",
+   "start": "2026-12-30T20:16:00+10:00",
+   "end": null,
+   "priority": "Low",
+   "last_updated": "2026-12-30T20:17:23+10:00",
+   "last_updated_text": "Wed 30 Dec 2026 08:17 PM AEST",
+   "provided_by": "Department of Transport and Main Roads",
+   "source_link": "https://qldtraffic.qld.gov.au/",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852130",
+   "region": "twinwaters",
+   "region_name": "Twin Waters",
+   "marker": [
+    -26.78603,
+    153.04526
+   ],
+   "geometry": {
+    "points": [
+     [
+      -26.78603,
+      153.04526
      ]
     ],
     "lines": []
