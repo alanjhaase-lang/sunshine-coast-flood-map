@@ -1,12 +1,14 @@
 {
- "generated_at": "2026-12-31T13:54:39+10:00",
- "generated_at_text": "Thu 31 Dec 2026 01:54 PM AEST",
+ "generated_at": "2026-12-31T22:06:25+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 10:06 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2026-12-31T13:53:49+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2026-12-31T22:03:26+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -42,8 +44,8 @@
    "start": "2026-12-29T10:34:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-31T12:53:55+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
+   "last_updated": "2026-12-31T19:47:25+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 07:47 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
@@ -82,8 +84,8 @@
    "start": "2026-12-29T17:29:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-31T12:53:44+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
+   "last_updated": "2026-12-31T19:47:14+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 07:47 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851934",
@@ -104,10 +106,10 @@
    }
   },
   {
-   "id": 852165,
-   "road": "Bruce Highway",
-   "description": "Just prior to Ilkley Road",
-   "locality": "Tanawha",
+   "id": 852280,
+   "road": "Bruce Highway (Caloundra Road)",
+   "description": "off ramp to Caloundra",
+   "locality": "Glenview",
    "lga": "Sunshine Coast Regional",
    "event_type": "Hazard",
    "event_subtype": "Stationary vehicle",
@@ -119,25 +121,25 @@
    "advice": "Proceed with caution",
    "information": null,
    "status": "Published",
-   "start": "2026-12-31T07:51:00+10:00",
+   "start": "2026-12-31T19:49:00+10:00",
    "end": null,
-   "priority": "Low",
-   "last_updated": "2026-12-31T12:53:48+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
+   "priority": "High",
+   "last_updated": "2026-12-31T19:51:14+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 07:51 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852165",
+   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852280",
    "region": "twinwaters",
    "region_name": "Twin Waters",
    "marker": [
-    -26.71228,
-    153.02362
+    -26.77432,
+    153.04207
    ],
    "geometry": {
     "points": [
      [
-      -26.71228,
-      153.02362
+      -26.77432,
+      153.04207
      ]
     ],
     "lines": []
