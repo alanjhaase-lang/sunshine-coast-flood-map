@@ -1,27 +1,19 @@
 {
- "generated_at": "2026-12-31T22:06:32+10:00",
+ "generated_at": "2027-01-01T05:55:18+10:00",
  "stale": false,
- "forecast_issued": "2026-12-31T20:57:42+10:00",
+ "forecast_issued": "2027-01-01T03:10:00+10:00",
  "forecast_stale": false,
  "forecast": {
   "aac": "QLD_PT002",
   "name": "Maroochydore",
   "days": [
    {
-    "date": "2026-12-31",
-    "min": null,
-    "max": null,
-    "precis": "Possible shower or storm.",
-    "icon": 16.0,
-    "pop": "40%"
-   },
-   {
     "date": "2027-01-01",
-    "min": 22,
+    "min": null,
     "max": 32,
-    "precis": "Possible early storm. Showers.",
-    "icon": 16.0,
-    "pop": "90%"
+    "precis": "Shower or two.",
+    "icon": 11.0,
+    "pop": "70%"
    },
    {
     "date": "2027-01-02",
@@ -34,10 +26,18 @@
    {
     "date": "2027-01-03",
     "min": 21,
-    "max": 28,
+    "max": 29,
     "precis": "Partly cloudy.",
     "icon": 3.0,
     "pop": "30%"
+   },
+   {
+    "date": "2027-01-04",
+    "min": 20,
+    "max": 28,
+    "precis": "Partly cloudy.",
+    "icon": 3.0,
+    "pop": "10%"
    }
   ]
  },
@@ -47,12 +47,12 @@
   "id": "040861",
   "wmo": "94569",
   "name": "Sunshine Coast Airport",
-  "obs_time": "2026-12-31T22:00:00+10:00",
+  "obs_time": "2027-01-01T05:40:00+10:00",
   "lat": -26.599,
   "lon": 153.0912,
   "url": "https://www.bom.gov.au/products/IDQ60801/IDQ60801.94569.shtml",
   "distance_km": 4.0,
-  "temp": 27.0,
+  "temp": 21.8,
   "max": {
    "value": 32.4,
    "time": "2026-12-31T11:35:00+10:00",
@@ -60,8 +60,8 @@
    "end": "2026-12-31T21:00:00+10:00"
   },
   "min": {
-   "value": 26.8,
-   "time": "2026-12-31T20:18:00+10:00",
+   "value": 21.6,
+   "time": "2027-01-01T05:37:00+10:00",
    "start": "2026-12-31T18:00:00+10:00",
    "end": "2027-01-01T09:00:00+10:00"
   }
@@ -70,7 +70,7 @@
   "https://www.bom.gov.au/fwo/IDQ11295.xml",
   "https://www.bom.gov.au/fwo/IDQ60920.xml"
  ],
- "attribution": "Forecast and observations © Commonwealth of Australia 2026, Bureau of Meteorology",
+ "attribution": "Forecast and observations © Commonwealth of Australia 2027, Bureau of Meteorology",
  "method": "Daily min/max = BOM town forecast for Maroochydore (IDQ11295). BOM removes today's minimum after the morning (and today's maximum late in the day); the frontend then uses the Sunshine Coast Airport running observed min (6pm-9am) / max (6am-9pm) from IDQ60920, labelled.",
  "warnings": []
 }
