@@ -1,14 +1,12 @@
 {
- "generated_at": "2026-12-31T09:40:26+10:00",
- "generated_at_text": "Thu 31 Dec 2026 09:40 AM AEST",
+ "generated_at": "2026-12-31T13:54:39+10:00",
+ "generated_at_text": "Thu 31 Dec 2026 01:54 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2026-12-31T09:40:06+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2026-12-31T13:53:49+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -44,8 +42,8 @@
    "start": "2026-12-29T10:34:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-31T06:28:03+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 06:28 AM AEST",
+   "last_updated": "2026-12-31T12:53:55+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
@@ -84,8 +82,8 @@
    "start": "2026-12-29T17:29:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-31T06:28:02+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 06:28 AM AEST",
+   "last_updated": "2026-12-31T12:53:44+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851934",
@@ -124,8 +122,8 @@
    "start": "2026-12-31T07:51:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2026-12-31T07:52:27+10:00",
-   "last_updated_text": "Thu 31 Dec 2026 07:52 AM AEST",
+   "last_updated": "2026-12-31T12:53:48+10:00",
+   "last_updated_text": "Thu 31 Dec 2026 12:53 PM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852165",
