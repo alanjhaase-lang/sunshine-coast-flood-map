@@ -1,12 +1,14 @@
 {
- "generated_at": "2027-01-01T11:19:46+10:00",
- "generated_at_text": "Fri 01 Jan 2027 11:19 AM AEST",
+ "generated_at": "2027-01-01T18:51:52+10:00",
+ "generated_at_text": "Fri 01 Jan 2027 06:51 PM AEST",
  "stale": false,
  "source": {
-  "used": "api",
-  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
-  "feed_published": "2027-01-01T11:17:55+10:00",
-  "errors": []
+  "used": "fallback",
+  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
+  "feed_published": "2027-01-01T18:42:18+10:00",
+  "errors": [
+   "api: HTTP 429"
+  ]
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -136,12 +138,16 @@
     "lines": [
      [
       [
-       -26.69683,
-       153.1154
+       -26.68549,
+       153.1051
       ],
       [
-       -26.69753,
-       153.11645
+       -26.68574,
+       153.10529
+      ],
+      [
+       -26.68698,
+       153.10627
       ]
      ],
      [
@@ -236,16 +242,12 @@
      ],
      [
       [
-       -26.68549,
-       153.1051
+       -26.69683,
+       153.1154
       ],
       [
-       -26.68574,
-       153.10529
-      ],
-      [
-       -26.68698,
-       153.10627
+       -26.69753,
+       153.11645
       ]
      ]
     ]
