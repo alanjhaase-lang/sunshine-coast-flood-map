@@ -1,14 +1,12 @@
 {
- "generated_at": "2027-01-01T05:55:12+10:00",
- "generated_at_text": "Fri 01 Jan 2027 05:55 AM AEST",
+ "generated_at": "2027-01-01T11:19:46+10:00",
+ "generated_at_text": "Fri 01 Jan 2027 11:19 AM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2027-01-01T05:51:30+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2027-01-01T11:17:55+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,54 +15,14 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 3,
+   "count": 2,
    "closed": 0,
-   "partial": 3
+   "partial": 2
   }
  ],
- "count": 3,
+ "count": 2,
  "excluded": [],
  "hazards": [
-  {
-   "id": 851853,
-   "road": "Bruce Highway",
-   "description": "on exit ramp to Frizzo Connection Road left shoulder",
-   "locality": "Tanawha",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Stationary vehicle",
-   "due_to": null,
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "Northbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-29T10:34:00+10:00",
-   "end": null,
-   "priority": "Low",
-   "last_updated": "2027-01-01T05:42:35+10:00",
-   "last_updated_text": "Fri 01 Jan 2027 05:42 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851853",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.7244,
-    153.04354
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.7244,
-      153.04354
-     ]
-    ],
-    "lines": []
-   }
-  },
   {
    "id": 851934,
    "road": "Bruce Highway",
@@ -84,8 +42,8 @@
    "start": "2026-12-29T17:29:00+10:00",
    "end": null,
    "priority": "Low",
-   "last_updated": "2027-01-01T05:42:30+10:00",
-   "last_updated_text": "Fri 01 Jan 2027 05:42 AM AEST",
+   "last_updated": "2027-01-01T10:06:01+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 10:06 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/851934",
@@ -124,8 +82,8 @@
    "start": "2026-12-31T19:49:00+10:00",
    "end": null,
    "priority": "High",
-   "last_updated": "2027-01-01T05:42:31+10:00",
-   "last_updated_text": "Fri 01 Jan 2027 05:42 AM AEST",
+   "last_updated": "2027-01-01T10:06:02+10:00",
+   "last_updated_text": "Fri 01 Jan 2027 10:06 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852280",
