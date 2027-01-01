@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T03:15:29+10:00",
- "generated_at_text": "Sat 02 Jan 2027 03:15 AM AEST",
+ "generated_at": "2027-01-02T08:49:07+10:00",
+ "generated_at_text": "Sat 02 Jan 2027 08:49 AM AEST",
  "stale": false,
  "source": {
   "used": "fallback",
   "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2027-01-02T02:43:01+10:00",
+  "feed_published": "2027-01-02T08:48:45+10:00",
   "errors": [
    "api: HTTP 429"
   ]
@@ -17,12 +17,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 2,
+   "count": 1,
    "closed": 0,
-   "partial": 2
+   "partial": 1
   }
  ],
- "count": 2,
+ "count": 1,
  "excluded": [],
  "hazards": [
   {
@@ -44,8 +44,8 @@
    "start": "2026-12-31T19:49:00+10:00",
    "end": null,
    "priority": "High",
-   "last_updated": "2027-01-02T00:54:58+10:00",
-   "last_updated_text": "Sat 02 Jan 2027 12:54 AM AEST",
+   "last_updated": "2027-01-02T07:32:41+10:00",
+   "last_updated_text": "Sat 02 Jan 2027 07:32 AM AEST",
    "provided_by": "Department of Transport and Main Roads",
    "source_link": "https://qldtraffic.qld.gov.au/",
    "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852280",
@@ -60,46 +60,6 @@
      [
       -26.77432,
       153.04207
-     ]
-    ],
-    "lines": []
-   }
-  },
-  {
-   "id": 852463,
-   "road": "Nicklin Way",
-   "description": "Nicklin Way and Palkana Drive Intersection",
-   "locality": "Warana",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Signal fault",
-   "due_to": null,
-   "impact": "All lanes affected",
-   "impact_type": "Lanes affected",
-   "severity": "partial",
-   "direction": "All directions",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2027-01-02T02:38:00+10:00",
-   "end": null,
-   "priority": "High",
-   "last_updated": "2027-01-02T02:39:21+10:00",
-   "last_updated_text": "Sat 02 Jan 2027 02:39 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852463",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.71995,
-    153.12956
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.71995,
-      153.12956
      ]
     ],
     "lines": []
