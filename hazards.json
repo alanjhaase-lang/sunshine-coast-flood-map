@@ -1,14 +1,12 @@
 {
- "generated_at": "2027-01-02T08:49:07+10:00",
- "generated_at_text": "Sat 02 Jan 2027 08:49 AM AEST",
+ "generated_at": "2027-01-02T13:16:26+10:00",
+ "generated_at_text": "Sat 02 Jan 2027 01:16 PM AEST",
  "stale": false,
  "source": {
-  "used": "fallback",
-  "url": "https://data.qldtraffic.qld.gov.au/events_v2.geojson",
-  "feed_published": "2027-01-02T08:48:45+10:00",
-  "errors": [
-   "api: HTTP 429"
-  ]
+  "used": "api",
+  "url": "https://api.qldtraffic.qld.gov.au/v2/events",
+  "feed_published": "2027-01-02T13:15:45+10:00",
+  "errors": []
  },
  "attribution": "Road data © State of Queensland (QLDTraffic), CC BY 4.0",
  "licence": "https://creativecommons.org/licenses/by/4.0/",
@@ -17,53 +15,12 @@
   {
    "id": "twinwaters",
    "name": "Twin Waters",
-   "count": 1,
+   "count": 0,
    "closed": 0,
-   "partial": 1
+   "partial": 0
   }
  ],
- "count": 1,
+ "count": 0,
  "excluded": [],
- "hazards": [
-  {
-   "id": 852280,
-   "road": "Bruce Highway (Caloundra Road)",
-   "description": "off ramp to Caloundra",
-   "locality": "Glenview",
-   "lga": "Sunshine Coast Regional",
-   "event_type": "Hazard",
-   "event_subtype": "Stationary vehicle",
-   "due_to": null,
-   "impact": "No blockage",
-   "impact_type": "No blockage",
-   "severity": "partial",
-   "direction": "Northbound",
-   "advice": "Proceed with caution",
-   "information": null,
-   "status": "Published",
-   "start": "2026-12-31T19:49:00+10:00",
-   "end": null,
-   "priority": "High",
-   "last_updated": "2027-01-02T07:32:41+10:00",
-   "last_updated_text": "Sat 02 Jan 2027 07:32 AM AEST",
-   "provided_by": "Department of Transport and Main Roads",
-   "source_link": "https://qldtraffic.qld.gov.au/",
-   "api_url": "https://api.qldtraffic.qld.gov.au/v2/events/852280",
-   "region": "twinwaters",
-   "region_name": "Twin Waters",
-   "marker": [
-    -26.77432,
-    153.04207
-   ],
-   "geometry": {
-    "points": [
-     [
-      -26.77432,
-      153.04207
-     ]
-    ],
-    "lines": []
-   }
-  }
- ]
+ "hazards": []
 }
